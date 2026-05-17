@@ -1,0 +1,24 @@
+本店所有项目都是经过完整测试修复的，都可以成功运行
+
+下面是项目推荐运行环境
+后端：推荐使用软件idea 环境jdk1.8+maven
+前端：推荐使用软件vscode 环境node16
+数据库：推荐使用软件navicat 环境mysql8
+
+如果你已经准备好了上述环境，接下来就可以开始运行
+运行步骤：
+1.数据库：打开navicat，新建数据库grad_wygl，字符集选择utf8mb4，然后导入sql文件
+2.后端：使用idea打开后端文件夹property-management-system的pom文件，在项目结构设置jdk1.8，配置本地maven，等待依赖加载完毕
+然后找到application-test.yml配置数据库，账号密码改成你的数据库账号密码，点击右上角启动后端，等待启动完毕
+3.前端：使用vscode打开前端文件夹property-management-front，打开终端窗口，输入命令npm i下载前端依赖，下载完输入运行命令npm run dev回车启动前端，等待启动完毕
+
+项目访问地址：http://localhost:9528/
+管理员：admin----123
+用户：zhangsan----123
+
+附带角色：（这些可自行选择需不需要）
+收费员：shoufeizhang----123
+维修员：weixiuliu----123
+业主管理员：yezhuguanli----123
+
+登录页背景图替换：在源码\property-management-front\src\assets\images中，替换bg1.jpg图片即可
